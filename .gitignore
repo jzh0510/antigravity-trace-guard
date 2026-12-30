@@ -1,0 +1,19 @@
+# Secrets & local environment (NEVER commit!)
+.env
+.env.*
+!.env.example
+
+# Evaluation outputs & temporary artifacts
+out/
+*.log
+eval_results*.json
+eval_report*.md
+retrieval_report*.json
+audit_report*.json
+
+# Python & macOS junk
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.DS_Store
